@@ -1,0 +1,232 @@
+# ===================================
+# NODE.JS & NPM
+# ===================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Package lock files (keep only one)
+# package-lock.json  # Uncomment if using yarn/pnpm
+# yarn.lock          # Uncomment if using npm/pnpm
+# pnpm-lock.yaml     # Uncomment if using npm/yarn
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+coverage/
+*.lcov
+.nyc_output
+
+# ===================================
+# REACT & BUILD FILES
+# ===================================
+build/
+dist/
+out/
+.next/
+.nuxt/
+.vuepress/dist
+.out
+.storybook-out
+storybook-static
+
+# ===================================
+# ENVIRONMENT & CONFIG
+# ===================================
+.env
+.env.*
+config/production.js
+config/staging.js
+.config
+
+# ===================================
+# DATABASE & STORAGE
+# ===================================
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.sql.backup
+*.sql.bak
+db_backup/
+database_dumps/
+mongodb.log
+dump.rdb
+
+# ===================================
+# LOGS & TEMPORARY FILES
+# ===================================
+logs/
+*.log
+tmp/
+temp/
+.tmp/
+
+# ===================================
+# UPLOADS & USER GENERATED CONTENT
+# ===================================
+# ❗ Cho phép đẩy thư mục uploads (vì anh muốn lưu ảnh mẫu)
+# → Nếu sau này cần bỏ qua, chỉ cần bỏ comment lại dòng bên dưới.
+# uploads/
+# public/uploads/
+storage/
+files/
+user_uploads/
+media/
+assets/uploads/
+.image-cache/
+thumbnails/
+
+# ===================================
+# DEVELOPMENT TOOLS
+# ===================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.*.swp
+.*.swo
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# ===================================
+# TESTING
+# ===================================
+coverage/
+.nyc_output/
+.coverage/
+htmlcov/
+test.db
+test.sqlite3
+*.test.db
+jest_coverage/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# ===================================
+# CACHE & TEMPORARY
+# ===================================
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.webpack/
+.next/
+.nuxt/
+dist/
+.cache/
+.svelte-kit/
+
+# ===================================
+# DEPLOYMENT & CI/CD
+# ===================================
+.dockerignore
+docker-compose.override.yml
+*.kubeconfig
+*.tfstate
+*.tfstate.*
+.terraform/
+.serverless/
+.vercel
+.netlify/
+
+# ===================================
+# MACOS & WINDOWS
+# ===================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# ===================================
+# SECURITY & CERTIFICATES
+# ===================================
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+*.cer
+jwt-key
+jwt-key.pub
+private.key
+public.key
+.htpasswd
+auth.json
+
+# ===================================
+# MONITORING & ANALYTICS
+# ===================================
+.lighthouse/
+lighthouse-report.html
+bundle-report.html
+webpack-bundle-analyzer-report.html
+
+# ===================================
+# BACKUP FILES
+# ===================================
+*.backup
+*.bak
+*.old
+*.orig
+*.save
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# ===================================
+# PROJECT SPECIFIC
+# ===================================
+fruit-shop.lnk
+local.config.js
+local.settings.json
+seeds/development/
+test-data/
+api-docs/
+documentation/generated/
+performance-results/
+load-test-reports/
+migrations/backup/
+
+# ===================================
+# LOCAL DEVELOPMENT ONLY
+# ===================================
+.local/
+.dev/
+.development/
+docs/local/
+notes/
+TODO.md
+ROADMAP.md
+scripts/personal/
+my-scripts/
+experiments/
+playground/
+sandbox/

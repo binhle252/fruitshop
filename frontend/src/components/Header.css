@@ -1,0 +1,1163 @@
+/* ========================================
+   HEADER STYLES - Green Theme
+   Complete Styling for Oanh Fruits & Flowers
+   ======================================== */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap');
+
+/* Font Variables */
+:root {
+  --menu-font: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ========================================
+   RESET & BASE STYLES
+   ======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-top: 125px; /* Chiều cao của header-top-bar + header-nav-bar */
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* ========================================
+   HEADER CONTAINER
+   ======================================== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: #fff;
+  width: 100%;
+}
+
+/* ========================================
+   TOP BAR SECTION (Logo, Search, Icons)
+   ======================================== */
+.header-top-bar {
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  padding: 15px 0;
+  width: 100%;
+}
+
+.header-top-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: nowrap;
+}
+
+/* ========================================
+   LOGO STYLES
+   ======================================== */
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: white;
+  transition: opacity 0.3s ease;
+  flex-shrink: 0;
+  min-width: 200px;
+}
+
+.header-logo:hover {
+  opacity: 0.9;
+}
+
+.logo-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white;
+  padding: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.logo-text-main {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: var(--menu-font);
+}
+
+.logo-text-sub {
+  font-size: 12px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: var(--menu-font);
+}
+
+/* ========================================
+   SEARCH BAR (Desktop)
+   ======================================== */
+.header-search-bar {
+  flex: 1;
+  max-width: 450px;
+  position: relative;
+}
+
+.search-input-main {
+  width: 100%;
+  padding: 12px 50px 12px 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 25px;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.95);
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.search-input-main:focus {
+  background: white;
+  border-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.search-input-main::placeholder {
+  color: #666;
+}
+
+.search-btn-main {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #4CAF50;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.search-btn-main:hover {
+  background: #45a049;
+  transform: translateY(-50%) scale(1.05);
+}
+
+/* ========================================
+   TOP RIGHT SECTION (Hotline & Cart)
+   ======================================== */
+.header-top-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+/* Hotline */
+.header-hotline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease;
+  padding: 8px 12px;
+}
+
+.header-hotline:hover {
+  opacity: 0.85;
+}
+
+.hotline-label {
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0.95;
+}
+
+.hotline-number {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Cart Icon */
+.header-cart-icon {
+  position: relative;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.header-cart-icon:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+.cart-icon-main {
+  font-size: 24px;
+  display: block;
+}
+
+.cart-badge-main {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ff4444;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 12px;
+  min-width: 20px;
+  text-align: center;
+  border: 2px solid #4CAF50;
+}
+
+/* ========================================
+   TOP BAR AUTH SECTION (New)
+   ======================================== */
+.header-top-auth {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 10px;
+}
+
+.top-auth-link {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  padding: 8px 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  white-space: nowrap;
+}
+
+.top-auth-link:hover {
+  background: white;
+  color: #4CAF50;
+  border-color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.top-auth-divider {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.top-user-menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 8px 15px;
+  border-radius: 25px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.top-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.top-logout-btn {
+  background: rgba(255, 68, 68, 0.9);
+  border: none;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px 14px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.top-logout-btn:hover {
+  background: #ff4444;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(255, 68, 68, 0.3);
+}
+
+/* Orders dropdown styles (desktop) */
+.orders-dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  width: 320px;
+  background: white;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+  border-radius: 10px;
+  padding: 10px;
+  z-index: 1200;
+  font-family: var(--menu-font);
+}
+
+.orders-dropdown-header {
+  font-weight: 700;
+  color: #111827;
+  padding: 6px 8px;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.orders-loading,
+.orders-error,
+.orders-empty {
+  padding: 12px 10px;
+  font-size: 13px;
+  color: #374151;
+}
+
+.orders-list {
+  list-style: none;
+  margin: 8px 0;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.orders-item {
+  border-radius: 8px;
+  padding: 8px;
+  transition: background 0.15s ease;
+}
+
+.orders-item a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+.orders-item:hover {
+  background: #f8fafc;
+}
+
+.orders-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.orders-item-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #6b7280;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.orders-item-status {
+  background: #f3f4f6;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.orders-dropdown-footer {
+  border-top: 1px solid #eef2f7;
+  padding-top: 8px;
+  text-align: center;
+}
+
+.orders-dropdown-footer a {
+  color: #10b981;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ========================================
+   NAVIGATION BAR (Desktop)
+   ======================================== */
+.header-nav-bar {
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+  width: 100%;
+}
+
+.nav-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-links-main {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ========================================
+   NAV LINK ITEMS
+   ======================================== */
+.nav-link-item {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 18px 20px;
+  display: block;
+  transition: all 0.3s ease;
+  position: relative;
+  white-space: nowrap;
+  font-family: var(--menu-font);
+  letter-spacing: 0.3px;
+}
+
+.nav-link-item:hover {
+  color: #4CAF50;
+  background: rgba(76, 175, 80, 0.05);
+}
+
+.nav-link-item.active {
+  color: #4CAF50;
+  font-weight: 600;
+}
+
+.nav-link-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 20px;
+  right: 20px;
+  height: 3px;
+  background: #4CAF50;
+  border-radius: 2px;
+}
+
+/* ========================================
+   DROPDOWN MENU
+   ======================================== */
+.nav-dropdown-wrapper {
+  position: relative;
+}
+
+.dropdown-trigger {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dropdown-trigger .arrow {
+  font-size: 10px;
+  transition: transform 0.3s ease;
+}
+
+.nav-dropdown-wrapper:hover .dropdown-trigger .arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu */
+.nav-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  min-width: 220px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  padding: 10px 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+
+.nav-dropdown-wrapper:hover .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-link {
+  display: block;
+  padding: 12px 20px;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-family: var(--menu-font);
+  letter-spacing: 0.2px;
+}
+
+.dropdown-link:hover {
+  background: rgba(76, 175, 80, 0.1);
+  color: #4CAF50;
+  padding-left: 25px;
+}
+
+.dropdown-link:first-child {
+  font-weight: 600;
+  color: #4CAF50;
+}
+
+/* ========================================
+   AUTH SECTION (Login/Register) - REMOVED FROM NAV BAR
+   ======================================== */
+/* Moved to top bar - see .header-top-auth above */
+
+/* ========================================
+   MOBILE MENU BUTTON
+   ======================================== */
+.mobile-menu-btn {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mobile-menu-btn span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.mobile-menu-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.mobile-menu-btn.active span:nth-child(1) {
+  transform: rotate(45deg) translate(7px, 7px);
+}
+
+.mobile-menu-btn.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.mobile-menu-btn.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* ========================================
+   MOBILE OVERLAY
+   ======================================== */
+.mobile-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: white;
+  z-index: 9999;
+  overflow-y: auto;
+  animation: slideInRight 0.3s ease-out;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Overlay Header */
+.overlay-header {
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.overlay-close {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.overlay-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(90deg);
+}
+
+/* ========================================
+   MOBILE SEARCH
+   ======================================== */
+.mobile-search-wrapper {
+  padding: 20px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.mobile-search {
+  position: relative;
+  width: 100%;
+}
+
+.mobile-search .search-input {
+  width: 100%;
+  padding: 12px 50px 12px 15px;
+  border: 2px solid #4CAF50;
+  border-radius: 25px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.mobile-search .search-input:focus {
+  border-color: #45a049;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.mobile-search .search-btn {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #4CAF50;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.mobile-search .search-btn:hover {
+  background: #45a049;
+  transform: translateY(-50%) scale(1.05);
+}
+
+/* ========================================
+   MOBILE MENU LIST
+   ======================================== */
+.menu-list {
+  padding: 10px 0;
+}
+
+.menu-item {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.menu-link {
+  display: block;
+  padding: 15px 20px;
+  color: #333;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-family: var(--menu-font);
+  letter-spacing: 0.3px;
+}
+
+.menu-link:hover,
+.menu-link.active {
+  background: rgba(76, 175, 80, 0.1);
+  color: #4CAF50;
+  padding-left: 25px;
+}
+
+/* ========================================
+   MOBILE ACCORDION
+   ======================================== */
+.overlay-accordion .accordion-toggle {
+  width: 100%;
+  padding: 15px 20px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.accordion-toggle:hover {
+  background: rgba(76, 175, 80, 0.05);
+  color: #4CAF50;
+}
+
+.accordion-toggle.open {
+  background: rgba(76, 175, 80, 0.1);
+  color: #4CAF50;
+}
+
+.accordion-toggle .chev {
+  transition: transform 0.3s ease;
+  font-size: 14px;
+}
+
+.accordion-toggle.open .chev {
+  transform: rotate(90deg);
+}
+
+/* Accordion Panel */
+.panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  background: #f9f9f9;
+}
+
+.panel.open {
+  max-height: 600px;
+}
+
+.panel a {
+  display: block;
+  padding: 12px 20px 12px 40px;
+  color: #555;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+}
+
+.panel a:hover {
+  background: white;
+  color: #4CAF50;
+  border-left-color: #4CAF50;
+  padding-left: 45px;
+}
+
+.panel a:first-child {
+  font-weight: 600;
+  color: #4CAF50;
+  margin-bottom: 5px;
+}
+
+/* ========================================
+   MENU DIVIDER
+   ======================================== */
+.menu-divider {
+  height: 8px;
+  background: #f5f5f5;
+  margin: 10px 0;
+  border-top: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* ========================================
+   SPECIAL MENU LINKS
+   ======================================== */
+/* Contact Link */
+.contact-link {
+  color: #4CAF50 !important;
+  font-weight: 600 !important;
+}
+
+.contact-link:hover {
+  background: rgba(76, 175, 80, 0.1) !important;
+}
+
+/* Cart Menu Link */
+.cart-menu-link {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-badge {
+  background: #ff4444;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 12px;
+  min-width: 24px;
+  text-align: center;
+}
+
+/* Auth Menu Links */
+.auth-menu-link {
+  color: #4CAF50 !important;
+  font-weight: 600 !important;
+}
+
+.auth-menu-link.register {
+  color: #2196F3 !important;
+}
+
+/* Admin Menu Link */
+.admin-menu-link {
+  color: #ff9800 !important;
+  font-weight: 600 !important;
+}
+
+/* ========================================
+   USER INFO MOBILE
+   ======================================== */
+.user-info-mobile {
+  background: rgba(76, 175, 80, 0.05);
+  padding: 15px 20px !important;
+  border-bottom: 1px solid rgba(76, 175, 80, 0.2) !important;
+}
+
+.user-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-avatar {
+  font-size: 24px;
+}
+
+.username {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  flex: 1;
+}
+
+.admin-badge {
+  background: #ff9800;
+  color: white;
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* Logout Button */
+.logout-menu-btn {
+  color: #f44336 !important;
+  font-weight: 600 !important;
+}
+
+.logout-menu-btn:hover {
+  background: rgba(244, 67, 54, 0.1) !important;
+}
+
+/* ========================================
+   RESPONSIVE BREAKPOINTS
+   ======================================== */
+
+/* Large Desktop */
+@media (max-width: 1400px) {
+  .header-top-container,
+  .nav-container {
+    max-width: 100%;
+  }
+}
+
+/* Desktop */
+@media (max-width: 1200px) {
+  .nav-link-item {
+    padding: 18px 12px;
+    font-size: 14px;
+  }
+  
+  .header-search-bar {
+    max-width: 380px;
+  }
+  
+  .logo-text-main {
+    font-size: 18px;
+  }
+  
+  .hotline-number {
+    font-size: 16px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 968px) {
+  .header-search-bar {
+    max-width: 300px;
+  }
+  
+  .nav-link-item {
+    padding: 18px 10px;
+    font-size: 13px;
+  }
+  
+  .hotline-number {
+    font-size: 15px;
+  }
+  
+  .logo-text-main {
+    font-size: 16px;
+  }
+  
+  .logo-text-sub {
+    font-size: 11px;
+  }
+  
+  .header-top-auth {
+    padding: 6px 12px;
+  }
+  
+  .top-auth-link {
+    font-size: 13px;
+    padding: 6px 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  /* Show mobile menu button */
+  .mobile-menu-btn {
+    display: flex;
+  }
+  
+  /* Hide desktop navigation */
+  .header-nav-bar {
+    display: none;
+  }
+  
+  /* Hide top auth on mobile */
+  .header-top-auth {
+    display: none;
+  }
+  
+  /* Adjust top bar for mobile */
+  .header-top-container {
+    padding: 0 15px;
+    gap: 15px;
+  }
+  
+  .header-search-bar {
+    display: none;
+  }
+  
+  .logo-img {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .logo-text-main {
+    font-size: 16px;
+  }
+  
+  .logo-text-sub {
+    font-size: 10px;
+  }
+  
+  .header-hotline {
+    display: none;
+  }
+  
+  .header-top-right {
+    gap: 10px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .header-top-bar {
+    padding: 10px 0;
+  }
+  
+  .header-top-container {
+    gap: 10px;
+    padding: 0 10px;
+  }
+  
+  .logo-img {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .logo-text-main {
+    font-size: 14px;
+  }
+  
+  .logo-text-sub {
+    display: none;
+  }
+  
+  .cart-icon-main {
+    font-size: 20px;
+  }
+  
+  .header-cart-icon {
+    padding: 8px;
+  }
+  
+  .cart-badge-main {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY & FOCUS STYLES
+   ======================================== */
+button:focus,
+a:focus,
+input:focus {
+  outline: 2px solid #4CAF50;
+  outline-offset: 2px;
+}
+
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible),
+input:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ========================================
+   SELECTION COLOR
+   ======================================== */
+::selection {
+  background: #4CAF50;
+  color: white;
+}
+
+::-moz-selection {
+  background: #4CAF50;
+  color: white;
+}
+
+/* ========================================
+   SCROLLBAR STYLING (For Mobile Overlay)
+   ======================================== */
+.mobile-overlay::-webkit-scrollbar {
+  width: 8px;
+}
+
+.mobile-overlay::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.mobile-overlay::-webkit-scrollbar-thumb {
+  background: #4CAF50;
+  border-radius: 4px;
+}
+
+.mobile-overlay::-webkit-scrollbar-thumb:hover {
+  background: #45a049;
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+@media print {
+  .header {
+    position: static;
+    box-shadow: none;
+  }
+  
+  .header-nav-bar,
+  .mobile-menu-btn,
+  .header-cart-icon,
+  .nav-auth-section,
+  .header-search-bar {
+    display: none !important;
+  }
+  
+  .header-top-bar {
+    background: white;
+    border-bottom: 2px solid #333;
+  }
+  
+  .logo-text-main,
+  .logo-text-sub {
+    color: #333;
+  }
+}
